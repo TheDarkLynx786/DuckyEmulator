@@ -12,4 +12,4 @@ I havent been working on this project in years due to college and other projects
 
 BRANCH DUCKYSCRIPT3 / 2025
 
-Hello, different author here. I don't have a hak5 Rubber Ducky, and I am continuing to iterate over this project by adding some DuckyScript3 functionality to the emulator, so I can test some programs without the actual hardware. There is much more to be added, and I will likely only be adding commands that fit my use case for my DS3 program. Feel free to add more functionality (especially for cross-OS compatibility on MacOS/Linux).
+Hello, different author here. I don't have a hak5 Rubber Ducky, and I am continuing to iterate over this project by adding some (and very limited!) DuckyScript3 functionality to the emulator, so I can test some programs without the actual hardware. There is much more to be added, and I will likely only be adding commands that fit my use case for my DS3 program. Feel free to add more functionality (especially for cross-OS compatibility on MacOS/Linux).
